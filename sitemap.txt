@@ -1,3 +1,4 @@
+http://hgo-hg.github.io/2026/12/19/%E8%AF%84%E8%AE%BA%E5%8C%BA%E6%AC%B8!/
 http://hgo-hg.github.io/2026/12/06/Hg%E5%92%8C%E5%9F%8E%E5%B8%82/
 http://hgo-hg.github.io/2026/11/29/API%E6%8E%A5%E5%8F%A3/
 http://hgo-hg.github.io/2026/12/19/Hg%E5%92%8Ccos%E5%BF%83%E7%90%86%E5%8C%BB%E7%94%9F/
@@ -11,8 +12,8 @@ http://hgo-hg.github.io/tags/Novels/
 http://hgo-hg.github.io/tags/Blog/
 http://hgo-hg.github.io/tags/Hg/
 http://hgo-hg.github.io/tags/%E5%BF%83%E7%90%86%E6%94%AF%E6%8C%81/
+http://hgo-hg.github.io/tags/City-Landscape/
+http://hgo-hg.github.io/tags/Dreamcore/
 http://hgo-hg.github.io/tags/tools/
 http://hgo-hg.github.io/tags/AI/
 http://hgo-hg.github.io/tags/Hexo/
-http://hgo-hg.github.io/tags/City-Landscape/
-http://hgo-hg.github.io/tags/Dreamcore/

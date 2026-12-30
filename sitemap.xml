@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>http://hgo-hg.github.io/2026/12/19/%E8%AF%84%E8%AE%BA%E5%8C%BA%E6%AC%B8!/</loc>
+    <loc>http://blog.hgo-hg.com/2026/12/19/%E8%AF%84%E8%AE%BA%E5%8C%BA%E6%AC%B8!/</loc>
     
     <lastmod>2026-12-19</lastmod>
     
@@ -11,7 +11,7 @@
   </url>
   
   <url>
-    <loc>http://hgo-hg.github.io/2026/12/06/Hg%E5%92%8C%E5%9F%8E%E5%B8%82/</loc>
+    <loc>http://blog.hgo-hg.com/2026/12/06/Hg%E5%92%8C%E5%9F%8E%E5%B8%82/</loc>
     
     <lastmod>2026-12-19</lastmod>
     
@@ -20,7 +20,7 @@
   </url>
   
   <url>
-    <loc>http://hgo-hg.github.io/2026/11/29/API%E6%8E%A5%E5%8F%A3/</loc>
+    <loc>http://blog.hgo-hg.com/2026/11/29/API%E6%8E%A5%E5%8F%A3/</loc>
     
     <lastmod>2026-12-19</lastmod>
     
@@ -29,7 +29,7 @@
   </url>
   
   <url>
-    <loc>http://hgo-hg.github.io/2026/12/19/Hg%E5%92%8Ccos%E5%BF%83%E7%90%86%E5%8C%BB%E7%94%9F/</loc>
+    <loc>http://blog.hgo-hg.com/2026/12/19/Hg%E5%92%8Ccos%E5%BF%83%E7%90%86%E5%8C%BB%E7%94%9F/</loc>
     
     <lastmod>2026-12-19</lastmod>
     
@@ -38,7 +38,7 @@
   </url>
   
   <url>
-    <loc>http://hgo-hg.github.io/about/index.html</loc>
+    <loc>http://blog.hgo-hg.com/about/index.html</loc>
     
     <lastmod>2026-12-19</lastmod>
     
@@ -47,7 +47,7 @@
   </url>
   
   <url>
-    <loc>http://hgo-hg.github.io/link/index.html</loc>
+    <loc>http://blog.hgo-hg.com/link/index.html</loc>
     
     <lastmod>2026-11-29</lastmod>
     
@@ -56,7 +56,7 @@
   </url>
   
   <url>
-    <loc>http://hgo-hg.github.io/2026/10/24/%E6%96%87%E4%BB%B6%E4%B8%AD%E8%BD%AC%E7%AB%99/</loc>
+    <loc>http://blog.hgo-hg.com/2026/10/24/%E6%96%87%E4%BB%B6%E4%B8%AD%E8%BD%AC%E7%AB%99/</loc>
     
     <lastmod>2026-10-24</lastmod>
     
@@ -65,7 +65,7 @@
   </url>
   
   <url>
-    <loc>http://hgo-hg.github.io/2026/09/12/Hg%E4%B8%8E18%E5%B2%81/</loc>
+    <loc>http://blog.hgo-hg.com/2026/09/12/Hg%E4%B8%8E18%E5%B2%81/</loc>
     
     <lastmod>2026-09-13</lastmod>
     
@@ -74,7 +74,7 @@
   </url>
   
   <url>
-    <loc>http://hgo-hg.github.io/2026/08/22/Hg%E5%92%8CHexo/</loc>
+    <loc>http://blog.hgo-hg.com/2026/08/22/Hg%E5%92%8CHexo/</loc>
     
     <lastmod>2026-08-23</lastmod>
     
@@ -84,72 +84,72 @@
   
 
   <url>
-    <loc>http://hgo-hg.github.io/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <loc>http://blog.hgo-hg.com/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
 
   
   <url>
-    <loc>http://hgo-hg.github.io/tags/Novels/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <loc>http://blog.hgo-hg.com/tags/Novels/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>http://hgo-hg.github.io/tags/Blog/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <loc>http://blog.hgo-hg.com/tags/Blog/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>http://hgo-hg.github.io/tags/Hg/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <loc>http://blog.hgo-hg.com/tags/tools/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>http://hgo-hg.github.io/tags/%E5%BF%83%E7%90%86%E6%94%AF%E6%8C%81/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <loc>http://blog.hgo-hg.com/tags/AI/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>http://hgo-hg.github.io/tags/City-Landscape/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <loc>http://blog.hgo-hg.com/tags/Hexo/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>http://hgo-hg.github.io/tags/Dreamcore/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <loc>http://blog.hgo-hg.com/tags/City-Landscape/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>http://hgo-hg.github.io/tags/tools/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <loc>http://blog.hgo-hg.com/tags/Dreamcore/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>http://hgo-hg.github.io/tags/AI/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <loc>http://blog.hgo-hg.com/tags/Hg/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>http://hgo-hg.github.io/tags/Hexo/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <loc>http://blog.hgo-hg.com/tags/%E5%BF%83%E7%90%86%E6%94%AF%E6%8C%81/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>

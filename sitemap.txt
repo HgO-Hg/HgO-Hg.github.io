@@ -1,3 +1,4 @@
+http://blog.hgo-hg.com/2026/12/31/2026/
 http://blog.hgo-hg.com/2026/12/19/%E8%AF%84%E8%AE%BA%E5%8C%BA%E6%AC%B8!/
 http://blog.hgo-hg.com/2026/12/06/Hg%E5%92%8C%E5%9F%8E%E5%B8%82/
 http://blog.hgo-hg.com/2026/11/29/API%E6%8E%A5%E5%8F%A3/
@@ -8,12 +9,13 @@ http://blog.hgo-hg.com/2026/10/24/%E6%96%87%E4%BB%B6%E4%B8%AD%E8%BD%AC%E7%AB%99/
 http://blog.hgo-hg.com/2026/09/12/Hg%E4%B8%8E18%E5%B2%81/
 http://blog.hgo-hg.com/2026/08/22/Hg%E5%92%8CHexo/
 http://blog.hgo-hg.com/
+http://blog.hgo-hg.com/tags/2026/
+http://blog.hgo-hg.com/tags/Hg/
 http://blog.hgo-hg.com/tags/Novels/
 http://blog.hgo-hg.com/tags/Blog/
-http://blog.hgo-hg.com/tags/tools/
-http://blog.hgo-hg.com/tags/AI/
+http://blog.hgo-hg.com/tags/%E5%BF%83%E7%90%86%E6%94%AF%E6%8C%81/
 http://blog.hgo-hg.com/tags/Hexo/
 http://blog.hgo-hg.com/tags/City-Landscape/
 http://blog.hgo-hg.com/tags/Dreamcore/
-http://blog.hgo-hg.com/tags/Hg/
-http://blog.hgo-hg.com/tags/%E5%BF%83%E7%90%86%E6%94%AF%E6%8C%81/
+http://blog.hgo-hg.com/tags/tools/
+http://blog.hgo-hg.com/tags/AI/
